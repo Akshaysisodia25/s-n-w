@@ -1,0 +1,49 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Manrope, sans-serif;
+    background-color: rgb(3, 0, 14);
+    color: white;
+}
+
+.nav{
+    display: flex;
+    padding-left: 70px;
+    gap: 20px;
+    font-size: 13px;
+    padding-top: 20px;
+
+    color: white;
+    border-bottom-radius: 4px;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.413);
+}
+
+.Movies {
+    margin-top: 20px;
+    margin-left: 5cqh;
+
+}
+
+.Movies img{
+    width: 290px;
+    padding: 8px;
+}
+
+.mov img:hover{
+    transform: scale(1.8px);
+}
+
+.mov{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.footer{
+    margin: 15px;
+    margin-left: 460px;
+}
